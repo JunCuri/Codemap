@@ -1,0 +1,4 @@
+Record #1: Symbol | Type: CLASS | Identifier: CLASS Widget
+Record #2: Symbol | Type: FUNCTION | Identifier: FUNCTION Widget::draw 0 PARAMETERS () NON-VARIADIC NON-TEMPLATED CV [ CONST ] REF [ NONE ]
+Record #3: Symbol | Type: CLASS | Identifier: STRUCT Point
+Record #4: Symbol | Type: CLASS | Identifier: UNION Number

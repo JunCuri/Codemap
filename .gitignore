@@ -1,6 +1,7 @@
 # Build directories
 build/
 cmake-build-*/
+build-check/
 
 # CMake
 CMakeCache.txt
@@ -47,3 +48,10 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Agentic docs
+FOR_CLAUDE/
+
+some.h
+goodfixture.cpp
+badfixture.cpp

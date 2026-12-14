@@ -1,0 +1,4 @@
+Record #1: Symbol | Type: FUNCTION | Identifier: FUNCTION helper 0 PARAMETERS () NON-VARIADIC NON-TEMPLATED
+Record #2: Symbol | Type: CLASS | Identifier: CLASS Widget
+Record #3: Symbol | Type: FUNCTION | Identifier: FUNCTION Widget::draw 0 PARAMETERS () NON-VARIADIC NON-TEMPLATED CV [ CONST ] REF [ NONE ]
+Record #4: Edge | Source: FUNCTION Widget::draw 0 PARAMETERS () NON-VARIADIC NON-TEMPLATED CV [ CONST ] REF [ NONE ], Target: FUNCTION helper 0 PARAMETERS () NON-VARIADIC NON-TEMPLATED
